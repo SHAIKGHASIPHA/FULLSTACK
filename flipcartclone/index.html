@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<hea>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flipcartclone</title>
+     
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+     <link href="./style.css" rel="stylesheet">
+     <link rel="icon" href="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/favicon.ico">
+
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" /> 
+     
+</head>
+<body>
+       <div class="top-navbar">
+           <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/fkheaderlogo_exploreplus-11f9e2.svg" width="160" height="40" title="Flipkart">
+
+           <div class="search"><i class="fa-solid fa-magnifying-glass"></i>
+            <input   id="inputTag" type="text" placeholder="Search Products,Brands and more" />
+       
+        </div>
+        <div class="loginpage" id="loginBtn">
+           
+            <i class="fa-solid fa-user"></i>
+             <span onClick="openLogin()">LOGIN</span>
+             <div id="loginContainer"></div>
+             
+             
+     </div>
+       <div class="cart"> <i class="fa-solid fa-cart-shopping"></i><p>Cart</p> </div>
+        
+            
+<div class="seller">
+  <i class="fa-solid fa-store"></i>
+  <span>Become a Seller</span>
+</div>
+<!-- <div id="dropdown">
+    <i class="fa-solid fa-ellipsis-vertical"></i>
+    
+
+</div> -->
+<div id="dropdown">
+  <i class="fa-solid fa-ellipsis-vertical"></i>
+
+  <div id="popup" class="popup hidden">
+    <p onclick="goProfile()">My Profile</p>
+    <p onclick="goOrders()">Orders</p>
+    <p onclick="logout()">Logout</p>
+  </div>
+</div>
+
+</div>
+
+   <div class="product" >
+  <section class="image-grid">
+
+  <div class="grid-item">
+    <a href="https://www.flipkart.com/mobile-phones-store?param=4111&fm=neo%2Fmerchandising&iid=M_bbbf8cbb-a73e-4687-bf22-986eeb25741b_1_X1NCR146KC29_MC.AH1NTIJZ241Z&cid=AH1NTIJZ241Z" target="_blank"
+     class="category-link">
+    <img src="5f2ee7f883cdb774.png" alt="">
+    <p>Mobiles</p>
+    </a>
+  </div>
+
+  <div class="grid-item">
+    <a href="https://www.flipkart.com/clothing-and-accessories/topwear/pr?sid=clo,ash&p[]=facets.ideal_for%255B%255D%3DMen&p[]=facets.ideal_for%255B%255D%3Dmen&otracker=categorytree&fm=neo%2Fmerchandising&iid=M_ecb02efd-c2c5-4851-8081-004f9221ed51_1_X1NCR146KC29_MC.RLI1MOY42WPG&cid=RLI1MOY42WPG"
+    targer="_blank" class="category-link">
+    <img src="shirts.png" alt="">
+    <p>Fashion</p>
+    </a>
+  </div>
+
+  <div class="grid-item">
+    <a href="https://www.flipkart.com/grocery-supermart-store?marketplace=GROCERY&fm=neo%2Fmerchandising&iid=M_f187da08-b8f3-4364-8dc4-5a289138821b_1_X1NCR146KC29_MC.XO8YX5A5U8SC&cid=XO8YX5A5U8SC"
+    target="_blank" class="category-link">
+    <img src="grocary.png" alt="">
+    <p>Grocery</p>
+    </a>
+  
+  </div>
+
+  <div class="grid-item">
+    <a href="https://www.flipkart.com/furniture/pr?sid=wwe&marketplace=FLIPKART&p%5B%5D=facets.rating%255B%255D%3D4%25E2%2598%2585%2B%2526%2Babove&p%5B%5D=facets.price_range.from%3D5000&p%5B%5D=facets.price_range.to%3DMax&fm=neo%2Fmerchandising&iid=M_6caebd20-0738-4f7c-b66a-d2cf839eb9a5_1_X1NCR146KC29_MC.AEHHHK4T3TAQ&cid=AEHHHK4T3TAQ"
+    target="_blank" class="category-link">
+    <img src="furniture.png" alt="">
+    <p>Furniture</p>
+    </a>
+  </div>
+
+  <div class="grid-item">
+    <a href="https://www.flipkart.com/audio-video/pr?sid=0pm&otracker=categorytree&fm=neo%2Fmerchandising&iid=M_a6ddb333-23f0-4095-a77d-a5cf1324d608_1_X1NCR146KC29_MC.10FP40LOO0ES&cid=10FP40LOO0ES" target="_blank" class="category-link">
+    <img src="devices.jpg" alt="">
+    <p>Devices</p>
+    </a>
+  </div>
+
+  <div class="grid-item">
+    <a href="https://www.flipkart.com/beauty-and-grooming/pr?sid=g9b&otracker=categorytree&p%5B%5D=facets.fulfilled_by%255B%255D%3DFlipkart%2BAssured&fm=neo%2Fmerchandising&iid=M_d3e33346-2b0d-424d-be63-92ad0ab1d333_1_X1NCR146KC29_MC.IO88TJKY3BY1&cid=IO88TJKY3BY1" target="_blank" class="category-link">
+    <img src="b3020c99672953b9.png" alt="">
+    <p>Beauty Products</p>
+    </a>
+  </div>
+
+  <div class="grid-item">
+    <a href="https://www.flipkart.com/laptops-store?otracker=nmenu_sub_Electronics_0_Laptops" target="_blank" class="category-link">
+    <img src="af646c36d74c4be9.png" alt="">
+    <p>Laptops</p>
+    </a>
+  </div>
+</section>
+</div>
+
+       </div>
+
+       <div class="animations">
+         <img src="74f0ad81e44e6e6f.webp" alt="empty"/> 
+       </div>
+
+       
+       
+    <div class="deals">
+  <div class="row justify-content-center align-items-center text-center w-100">
+
+    <div class="col-4 col-lg-2 d-flex flex-column align-items-center">
+      <a href="https://www.flipkart.com/wearable-smart-devices/smart-watches/pr?sid=ajy%2Cbuh&marketplace=FLIPKART&p%5B%5D=facets.brand%255B%255D%3DFastrack&hpid=SVKCw8G6nMCuH4Eqbt2Crap7_Hsxr70nj65vMAAFKlc%3D&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJGcm9tIOKCuTEsMzk5Il0sInZhbHVlVHlwZSI6Ik1VTFRJX1ZBTFVFRCJ9fSwiaGVyb1BpZCI6eyJzaW5nbGVWYWx1ZUF0dHJpYnV0ZSI6eyJrZXkiOiJoZXJvUGlkIiwiaW5mZXJlbmNlVHlwZSI6IlBJRCIsInZhbHVlIjoiU01XSDNQWVpUSlFHTUhGSCIsInZhbHVlVHlwZSI6IlNJTkdMRV9WQUxVRUQifX0sInRpdGxlIjp7Im11bHRpVmFsdWVkQXR0cmlidXRlIjp7ImtleSI6InRpdGxlIiwiaW5mZXJlbmNlVHlwZSI6IlRJVExFIiwidmFsdWVzIjpbIkZhc3RyYWNrIFNtYXJ0d2F0Y2hlcyJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX19fX0%3D" target="_blank" class="category-link">
+      <img src="-original-imagxrhetgfuebnn.webp" class="category-img">
+      
+      <p>Fastack Smartwatches</p>
+      <h5> from <i class="fa-solid fa-indian-rupee-sign"></i>6,555</h5>
+      </a>
+    </div>
+
+    <div class="col-4 col-lg-2 d-flex flex-column align-items-center">
+     <a href=" https://www.flipkart.com/computers/monitors/pr?sid=6bo%2C9no&fm=neo%2Fmerchandising&iid=M_ce1a6f68-d7d2-4ae1-875c-0d0877d9a11f_2_372UD5BXDFYS_MC.ECL5SFI77NSY&otracker1=hp_rich_navigation_PINNED_neo%2Fmerchandising_NA_NAV_EXPANDABLE_navigationCard_cc_3_L2_view-all&cid=ECL5SFI77NSY&p%5B%5D=facets.fulfilled_by%255B%255D%3DFlipkart%2BAssured&p%5B%5D=facets.brand%255B%255D%3DDELL&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJGcm9tIOKCuTgyNzkiXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19LCJ0aXRsZSI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ0aXRsZSIsImluZmVyZW5jZVR5cGUiOiJUSVRMRSIsInZhbHVlcyI6WyJNb25pdG9yIl0sInZhbHVlVHlwZSI6Ik1VTFRJX1ZBTFVFRCJ9fSwiaGVyb1BpZCI6eyJzaW5nbGVWYWx1ZUF0dHJpYnV0ZSI6eyJrZXkiOiJoZXJvUGlkIiwiaW5mZXJlbmNlVHlwZSI6IlBJRCIsInZhbHVlIjoiTU9OSEFFRVROOFpSRkI1SyIsInZhbHVlVHlwZSI6IlNJTkdMRV9WQUxVRUQifX19fX0%3D" target="_blank" class="category-link">
+      <img src="-original-imahagy2cefszqgy.webp" class="category-img">
+      <p>Monitor</p>
+      <h5>from <i class="fa-solid fa-indian-rupee-sign"></i>8, 279</h5>
+      </a>
+    </div>
+
+    <div class="col-4 col-lg-2 d-flex flex-column align-items-center">
+      <a href="https://www.flipkart.com/computers/computer-peripherals/projectors/pr?sid=6bo%2Ctia%2C1hx&fm=neo%2Fmerchandising&iid=M_0cc842bf-96c6-4409-b385-b0a904682f33_2_372UD5BXDFYS_MC.ICU0BSHGNPBF&otracker1=hp_rich_navigation_PINNED_neo%2Fmerchandising_NA_NAV_EXPANDABLE_navigationCard_cc_4_L2_view-all&cid=ICU0BSHGNPBF&p%5B%5D=facets.fulfilled_by%255B%255D%3DFlipkart%2BAssured&p%5B%5D=facets.brand%255B%255D%3DEgate&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJGcm9tIOKCuTY5OTAiXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19LCJ0aXRsZSI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ0aXRsZSIsImluZmVyZW5jZVR5cGUiOiJUSVRMRSIsInZhbHVlcyI6WyJQcm9qZWN0b3IiXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19LCJoZXJvUGlkIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6Imhlcm9QaWQiLCJpbmZlcmVuY2VUeXBlIjoiUElEIiwidmFsdWUiOiJQUk9GU0ZYTlpWMkNBWlk2IiwidmFsdWVUeXBlIjoiU0lOR0xFX1ZBTFVFRCJ9fX19fQ%3D%3D" target="_blank" class="category-link">
+      <img src="i9-pro-max-fhd-1080p-e03i31-10-e03i31-led-projector-egate-original-imahgxvbyhh7uejw.webp" class="category-img">
+      
+      <p>Projector</p>
+      <h5>from <i class="fa-solid fa-indian-rupee-sign"></i>6,999</h5>
+  </a>
+    </div>
+
+    <div class="col-4 col-lg-2 d-flex flex-column align-items-center">
+     <a href="https://www.flipkart.com/audio-video/speakers/pr?sid=0pm%2C0o7&sort=popularity&param=8755&p%5B%5D=facets.rating%255B%255D%3D3%25E2%2598%2585%2B%2526%2Babove&p%5B%5D=facets.rating%255B%255D%3D4%25E2%2598%2585%2B%2526%2Babove&p%5B%5D=facets.price_range.from%3D599&p%5B%5D=facets.price_range.to%3DMax&p%5B%5D=facets.type%255B%255D%3DHome%2BAudio%2BSpeaker&p%5B%5D=facets.type%255B%255D%3DGaming%2BSpeaker&p%5B%5D=facets.type%255B%255D%3DHome%2BTheatre&p%5B%5D=facets.type%255B%255D%3DLaptop%252FDesktop%2BSpeaker&p%5B%5D=facets.type%255B%255D%3DMobile%252FTablet%2BSpeaker&p%5B%5D=facets.type%255B%255D%3DSoundbar&param=443&hpid=-9HuwFIVtikIZ8W21KTsvKp7_Hsxr70nj65vMAAFKlc%3D&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJGcm9tIOKCuTQ5OSoiXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19LCJoZXJvUGlkIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6Imhlcm9QaWQiLCJpbmZlcmVuY2VUeXBlIjoiUElEIiwidmFsdWUiOiJBQ0NHSjY1R0dUREVKQkJOIiwidmFsdWVUeXBlIjoiU0lOR0xFX1ZBTFVFRCJ9fSwidGl0bGUiOnsibXVsdGlWYWx1ZWRBdHRyaWJ1dGUiOnsia2V5IjoidGl0bGUiLCJpbmZlcmVuY2VUeXBlIjoiVElUTEUiLCJ2YWx1ZXMiOlsiQmVzdCBTZWxsaW5nIE1vYmlsZSBTcGVha2VycyJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX19fX0%3D"
+     target="_blank" class="category-link">
+      <img src="srs-xb23-sony-original-imaftk66vjxp86h5.webp" class="category-img">
+      <p>Mobile Speaker</p>
+      <h5>from <i class="fa-solid fa-indian-rupee-sign"></i>499</h5>
+      </a>
+    </div>
+
+    <div class="col-4 col-lg-2 d-flex flex-column align-items-center">
+      <a href="https://www.flipkart.com/audio-video/headset/pr?sid=0pm%2Cfcn&p%5B%5D=facets.connectivity%255B%255D%3DBluetooth&sort=popularity&p%5B%5D=facets.rating%255B%255D%3D3%25E2%2598%2585%2B%2526%2Babove&p%5B%5D=facets.rating%255B%255D%3D4%25E2%2598%2585%2B%2526%2Babove&p%5B%5D=facets.price_range.from%3D599&p%5B%5D=facets.price_range.to%3DMax&p%5B%5D=facets.headphone_type%255B%255D%3DTrue%2BWireless&param=866&hpid=WqCPtE2MbDEYEbYbttXC1qp7_Hsxr70nj65vMAAFKlc%3D&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJHcmFiIE5vdyJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX0sImhlcm9QaWQiOnsic2luZ2xlVmFsdWVBdHRyaWJ1dGUiOnsia2V5IjoiaGVyb1BpZCIsImluZmVyZW5jZVR5cGUiOiJQSUQiLCJ2YWx1ZSI6IkFDQ0g5M1ZZUUtBRldWQUUiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19LCJ0aXRsZSI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ0aXRsZSIsImluZmVyZW5jZVR5cGUiOiJUSVRMRSIsInZhbHVlcyI6WyJCZXN0IFRydWV3aXJlbGVzcyBIZWFkcGhvbmVzIl0sInZhbHVlVHlwZSI6Ik1VTFRJX1ZBTFVFRCJ9fX19fQ%3D%3D" target="_blank" class="category-link">
+      <img src="nord-buds-ce-oneplus-original-imagfyk4hyvgg6ze.webp" class="category-img">
+      <p>wirelessHeadphones</p>
+      <h5>from <i class="fa-solid fa-indian-rupee-sign"></i>999</h5>
+      </a>
+    </div>
+   
+
+    <div class="col-4 col-lg-2 d-flex flex-column align-items-center">
+      <a href="https://www.flipkart.com/all/~cs-6f5af2c6fd4068ce713d184f1481cd2b/pr?sid=osp,cil,1cu&marketplace=FLIPKART&restrictLocale=true" target="_blank" class="category-link">
+      <img src="6-biss-2031-blu-wht-40-bruton-blue-original-imahczyufwkmpeyq.webp" class="category-img">
+      <p>Men's Short Shoes</p>
+      <h5>from <i class="fa-solid fa-indian-rupee-sign"></i>599</h5>
+      </a>
+    </div>
+  </div>
+</div>
+  
+<div class="main-grid">
+
+  <div class="column">
+    <div class="item"> 
+      <a href="https://www.flipkart.com/all/~cs-724b150da313d7ea87b6f1f69a302235/pr?sid=upp,3t7&marketplace=FLIPKART&restrictLocale=true" target="_blank" class="category-link">
+      <img src="-original-imah4yh7uv8hyvwm.webp" alt="bottles">
+      <p>WaterBottles &Flasks</p>
+      <h6>top 60%offer</h6>
+      </a>
+    </div>
+    <div class="item">
+      <a href="https://www.flipkart.com/all/~cs-c46374e7bd73cf0776bb26921656c780/pr?sid=jra,knw,llw&marketplace=FLIPKART&restrictLocale=true" target="_blank" class="category-link">
+      <img src="self-design-emboos-printed-blanket-printed-db-01-t1-gkm-original-imahfxbchqufffrs.webp" alt="blankets">
+      <p>Blankets</p>
+      <h6>best 30% Offers</h6>
+      </a>
+    </div>
+    <div class="item">
+      <a href="https://www.flipkart.com/all/~cs-8b813c3829a3723aebaef347eba7112a/pr?sid=arb,kjw,bm1&marketplace=FLIPKART&restrictLocale=true" target="_blank" class="category-link">
+      <img src="cherry-art-amori-small-cherry-amori-1601-analog-maxwell-original-imagjvtdsjfaspzk.webp" alt="watche">
+      <p>Wall Clocks</p>
+      <h6>50% Offers</h6>
+      </a>
+    </div>
+    <div class="item">
+      <a href="https://www.flipkart.com/all/~cs-2e1c1fe4f448727ebea5891f918b6c17/pr?sid=wwe,q7b,7zt&marketplace=FLIPKART&restrictLocale=true" target="_blank" class="category-link">
+      <img src="cup-stand-smile-shape-for-home-kitchen-dining-table-rt-home-original-imahhfd2ezwtpfhg.webp" alt="cups">
+      <p>Kitchen Racks</p>
+      <h6>30% Offer</h6>
+      </a>
+    </div>
+  </div>
+
+  <div class="column">
+    <div class="item">
+      <a href="https://www.flipkart.com/clothing-and-accessories/ethnic-wear/kurtas/women-kurtas-and-kurtis/pr?sid=clo,cfv,cib,rkt&q=kurtas+kurtis&otracker=cate" target="_blank" class="category-link">
+      <img src="xl-02-pari-kurti-janki-creation-original-imahj5gyqgzvamyq.webp" alt="Shoes">
+      <p>Womens Wear</p>
+      <h6>Top 80% Offers</h6>
+      </a>
+    </div>
+    <div class="item">
+      <a href="https://www.flipkart.com/clothing-and-accessories/topwear/tshirt/men-tshirt/pr?sid=clo,ash,ank,edy&otracker=categorytree&otracker=nmenu_sub_Men_0_T-Shirts" target="_blank" class="category-link">
+      
+      <img src="xxl-tshirt-black-white-peacock-kroptee-resized-2-original-imahfz8rytz8z5bn.webp" alt="shirts">
+      <p>T-shirts</p>
+      <h6>Beast Deals</h6>
+      </a>
+    </div>
+    <div class="item">
+      <a href="https://www.flipkart.com/clothing-and-accessories/topwear/shirt/men-shirt/casual-shirt/pr?sid=clo,ash,axc,mmk,kp7&otracker=categorytree&otracker=nmenu_sub_Men_0_Casual%20Shirts" target="_blank" class="category-link">
+      <img src="l-frml-st2-vebnor-original-imahcjn62yjzkg5b.webp" alt="shirts">
+      <p>Mens Shirts</p>
+      <h6>best Offers</h6>
+      </a>
+    </div>
+    <div class="item">
+      <a href="https://www.flipkart.com/search?q=chunnis+for+women&sid=clo%2Cqd8%2Ct6b%2Cpjy&as=on&as-show=on&otracker=AS_QueryStore_HistoryAutoSuggest_1_3_na_na_na&otracker1=AS_QueryStore_HistoryAutoSuggest_1_3_na_na_na&as-pos=1&as-type=HISTORY&suggestionId=chunnis+for+women%7CWomen%27s+Dupattas&requestId=69c3ac0e-7118-40ca-8107-6e4821817fb4&as-searchtext=chu" target="_blank" class="category-link">
+      <img src="2-meters-box-8p-wbrnc-raniroyalmerun-vastrabazaar-original-imah7phjna4m4nzb.webp" alt="Cunnies">
+      <p>Chunnies</p>
+      <h6>50% offers</h6>
+      </a>
+    </div>
+  </div>
+
+  <div class="columnbig-banner">
+    
+  <a href="https://www.flipkart.com/clothing-and-accessories/topwear/pr?sid=clo,ash&p[]=facets.ideal_for%255B%255D%3DMen&p[]=facets.ideal_for%255B%255D%3Dmen&otracker=categorytree&fm=neo%2Fmerchandising&iid=M_8c16e186-eaa6-4176-b48c-da0b1da45174_1_X1NCR146KC29_MC.RLI1MOY42WPG&cid=RLI1MOY42WPG" target="_blank" class="category-link">
+      <img src="6c3c5fe2-c236-4fa2-8d97-595e1e01da01.webp">
+      </a>
+    
+    </div>
+
+</div>
+   <!-- <div class="stories">
+      <h5>Top Stories:Brand History</h5> -->
+    <div class="stories">
+  <h5>Top Stories: Brand Directory</h5>
+
+  <p>
+    <span class="sony">MOST SEARCHED FOR ON FLIPKART:</span>
+    iPhone 15 | iPhone 15 Plus | iPhone 15 Pro | Samsung Galaxy S23 | Samsung Galaxy S24 |
+    Vivo T2 | Redmi Note 13 | Realme Narzo | OnePlus Nord | Motorola Edge |
+    Laptops | Gaming Laptops | Smart TVs | Bluetooth Speakers | Smart Watches
+  </p>
+
+  <p>
+    <span class="sony">Mobiles:</span>
+    iPhone | Samsung | Redmi | Realme | Vivo | Oppo | OnePlus | Motorola |
+    Infinix | Tecno | Lava | Nokia | Google Pixel | Asus
+  </p>
+
+  <p>
+    <span class="sony">Electronics:</span>
+    Televisions | Speakers | Headphones | Soundbars | Cameras | Printers |
+    Monitors | Routers | Projectors | Gaming Consoles
+  </p>
+
+  <p>
+    <span class="sony">Men's Wear:</span>
+    Shirts | T-Shirts | Jeans | Jackets | Shoes | Sandals
+  </p>
+
+  <p>
+    <span class="sony">Home & Furniture:</span>
+    Beds | Sofas | Chairs | Wardrobes | Mattresses | Home Decor
+  </p>
+</div>
+
+       <div class="footer">
+         
+      <div class="content">
+        <p style="color:white">ABOUT</p>
+        <a href="https://www.flipkart.com/helpcentre?otracker=footer_navlinks">contact us</a>
+        <a href="https://corporate.flipkart.net/corporate-home">About Us</a>
+        <a href="https://www.flipkartcareers.com/flipkart/?otracker=footer_navlinks">Career</a>
+        <a href="https://stories.flipkart.com/?otracker=footer_navlinks">Flipcart Stories</a>
+        <a href="https://www.flipkart.com/corporate-information">Information</a>
+
+        
+      </div>
+      <div class="content">
+        <p >GROUP COMPANIES</p>
+        <a href="https://www.myntra.com/">Myntra</a>
+        <a href="https://www.cleartrip.com/">cleartrip</a>
+        <a href="https://www.shopsy.in/">Shopsy</a>
+      </div>
+      <div class="content">
+        <p>HELP</p>
+        <a href="https://www.flipkart.com/pages/payments">Payments</a>
+        <a href="https://www.flipkart.com/pages/shipping">Shipping</a>
+        <a href="https://www.flipkart.com/helpcentre?catalog=55c9c6edb000002e002c1701&view=CATALOG">Cancleation&return</a>
+        <a href="https://www.flipkart.com/helpcentre?catalog=55c9c8e2b0000023">FAQ</a>
+      </div>
+      <div class="content">
+        <p>CONSUMER POLICY</p>
+        <a href="https://www.flipkart.com/pages/returnpolicy?otracker=footer_navlinks">Cancleation&Return</a>
+        <a href="https://www.flipkart.com/pages/terms?otracker=footer_navlinks">Terms of Use</a>
+        <a href="https://www.flipkart.com/pages/paymentsecurity?otracker=footer_navlinks">Security</a>
+        <a href="https://www.flipkart.com/pages/privacypolicy?otracker=footer_navlinks">Privacy</a>
+        <a href="https://fssai.gov.in/cms/food-safety-connect.php">Safety</a>
+        <a href="https://www.flipkart.com/sitemap?otracker=footer_navlinks">Sitemap</a>
+      </div>
+      <div class="content">
+        <p>Mail Us</p>
+        <span>Flipkart Internet Private Limited,
+
+Buildings Alyssa, Begonia &
+
+Clove Embassy Tech Village,
+
+Outer Ring Road, Devarabeesanahalli Village,
+
+Bengaluru, 560103,
+
+Karnataka, India</span>
+
+<p>Social</p>
+<div class="social-icons">
+<a href="https://facebook.com" target="_blank">
+  <i class="fa-brands fa-facebook"></i>
+</a>
+
+<a href="https://instagram.com" target="_blank">
+  <i class="fa-brands fa-instagram"></i>
+</a>
+
+<a href="https://youtube.com" target="_blank">
+  <i class="fa-brands fa-youtube"></i>
+</a>
+</div>
+
+      </div>
+      <div class="content">
+        <p>Registered Office Address:</p>
+        <span>Flipkart Internet Private Limited,
+
+Buildings Alyssa, Begonia &
+
+Clove Embassy Tech Village,
+
+Outer Ring Road, Devarabeesanahalli Village,
+
+Bengaluru, 560103,
+
+Karnataka, India
+
+CIN : U51109KA2012PTC066107
+
+Telephone: 044-45614700 / 044-67415800</span>
+      </div>
+      
+       </div>
+
+
+
+      <script>
+
+
+  function openLogin() {
+  document.getElementById("loginContainer").innerHTML = `
+    <div class="overlay" onclick="closeLogin()"></div>
+
+    <div class="login-box flipkart-style">
+      <div class="left-side">
+        <h2>Login</h2>
+        <p>Get access to your Orders, Wishlist, and Recommendations</p>
+        <img src="https://static-assets-web.flixcart.com/www/linchpin/fk-cp-zion/img/login_img_c4a81e.png" alt="Flipkart Login Image" />
+      </div>
+
+      <div class="right-side">
+        <div class="tabs">
+          <button id="loginTab" class="active" onclick="showLogin()">Login</button>
+          <button id="registerTab" onclick="showRegister()">Register</button>
+        </div>
+
+        <div class="form-container">
+          <!-- LOGIN FORM -->
+          <div id="loginForm">
+            <input type="email" id="loginEmail" placeholder="Enter Email"><br>
+            <input type="password" id="loginPassword" placeholder="Enter Password"><br>
+            <button type="button" onClick="handleLogin()">Login</button>
+          </div>
+
+          <!-- REGISTER FORM -->
+          <div id="registerForm" style="display:none">
+            <input type="text" id="regName" placeholder="Enter Name"><br>
+            <input type="email" id="regEmail" placeholder="Enter Email"><br>
+            <input type="password" id="regPassword" placeholder="Enter Password"><br>
+            <button type="button" onClick="handleRegister()">Register</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+
+function showLogin() {
+  document.getElementById("loginForm").style.display = "block";
+  document.getElementById("registerForm").style.display = "none";
+
+  document.getElementById("loginTab").classList.add("active");
+  document.getElementById("registerTab").classList.remove("active");
+}
+function showRegister() {
+  document.getElementById("loginForm").style.display = "none";
+  document.getElementById("registerForm").style.display = "block";
+
+  document.getElementById("loginTab").classList.remove("active");
+  document.getElementById("registerTab").classList.add("active");
+}
+   
+
+
+function handleLogin() {
+  const email = document.getElementById("loginEmail").value;
+  const password = document.getElementById("loginPassword").value;
+
+  fetch("http://localhost:5000/api/auth/login", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ email, password })
+  })
+  .then(res => res.json())
+  .then(data => {
+    console.log(data); 
+
+    if (data.token) {
+      localStorage.setItem("token", data.token);
+      alert("Login successful");
+
+      // ✅ REDIRECT TO HOME
+      window.location.href = "index.html";
+    } else {
+      alert(data.message);
+    }
+  })
+  .catch(() => alert("Login failed"));
+}
+
+
+
+
+function handleRegister() {
+   const username = document.getElementById("regName").value; 
+  const email = document.getElementById("regEmail").value;
+  const password = document.getElementById("regPassword").value;
+
+  if (!username || !email || !password){
+    alert("Please fill all fields");
+    return;
+  }
+
+  fetch("http://localhost:5000/api/auth/register", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({username, email, password }),
+  })
+    .then(res => res.json())
+    .then(data => {
+      alert(data.message);
+      if (data.message === "User registered successfully") {
+        showLogin(); // auto switch to login
+      }
+    })
+    .catch(err => {
+      console.error(err);
+      alert("Registration failed");
+    });
+}
+          
+
+
+
+const dropdown = document.getElementById("dropdown");
+const popup = document.getElementById("popup");
+
+dropdown.addEventListener("click", function (e) {
+  e.stopPropagation();           // stop bubbling
+  popup.classList.toggle("hidden");
+});
+
+document.addEventListener("click", function () {
+  popup.classList.add("hidden");
+});
+
+
+
+</script>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
